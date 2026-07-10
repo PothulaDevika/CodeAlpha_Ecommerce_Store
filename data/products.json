@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 1999,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+    "description": "Comfortable over-ear wireless headphones with noise cancellation and 20-hour battery life."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 3499,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
+    "description": "Fitness smart watch with heart-rate monitor, sleep tracking, and 7-day battery backup."
+  },
+  {
+    "id": 3,
+    "name": "Backpack",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=400&fit=crop",
+    "description": "Water-resistant laptop backpack with padded compartments and USB charging port."
+  },
+  {
+    "id": 5,
+    "name": "Mechanical Keyboard",
+    "price": 2799,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=400&fit=crop",
+    "description": "RGB backlit mechanical keyboard with tactile switches, ideal for coding and gaming."
+  },
+  {
+    "id": 6,
+    "name": "Sunglasses",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop",
+    "description": "UV-protected polarized sunglasses with a lightweight frame."
+  }
+]
